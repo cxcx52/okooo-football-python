@@ -12,7 +12,7 @@ os.environ['NO_PROXY'] = '*'
 
 # ================= 配置区 =================
 # 【核心】务必使用最新鲜的 Cookie
-COOKIES_STR = "OKSID=e38ec19eabe3dc608ff4f40e8868dac2288d2d7a; IMUserName=%E5%9F%83%E8%AF%BA355299; acw_tc=76b20f7117777737088387443e212cafc14e3e9eb9d90950b12a04763d755c; LastUrl=; PHPSESSID=e38ec19eabe3dc608ff4f40e8868dac2288d2d7a; pm=; IMUserID=34556226; _ga=GA1.1.1074747224.1777773709; M_UserName=%22%5Cu57c3%5Cu8bfa355299%22; M_UserID=34556226; M_Ukey=6cadd60d261f6b6cbc4e98b60ea745c6; OkAutoUuid=50b8d0d2979fdc3b6d4cde097ea58696; OkMsIndex=8; _ga_B3LCXP8H9E=GS2.1.s1777773708$o1$g1$t1777773724$j44$l1$h1934091186"
+COOKIES_STR = ""
 COMPANIES = {
     "WH": 14, "B365": 27, "IW": 43, "1XBET": 744, 
     "BF": 19, "SBO": 280, "188BET": 322, "SABA": 220, "PIN": 50
